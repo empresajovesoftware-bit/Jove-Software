@@ -1,0 +1,87 @@
+export default function Footer() {
+  return (
+    <footer className="relative bg-[#020617] border-t border-white/10 overflow-hidden">
+
+      {/* BG */}
+      <div className="absolute inset-0">
+
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-violet-500/10 blur-[180px] rounded-full" />
+
+      </div>
+
+      <div className="container-premium relative z-10 py-14">
+
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
+
+          {/* LEFT */}
+          <div>
+
+            <h2 className="text-3xl font-black text-white">
+
+              Jove Software
+
+            </h2>
+
+            <p className="text-slate-400 mt-4 max-w-xl leading-relaxed">
+
+              Engineering premium enterprise systems,
+              scalable SaaS ecosystems, AI infrastructures,
+              and future digital experiences for modern companies.
+
+            </p>
+
+          </div>
+
+          {/* RIGHT */}
+          <div className="flex flex-wrap gap-10 text-slate-400">
+
+            <a href="#" className="hover:text-cyan-300 transition-all">
+
+              Home
+
+            </a>
+
+            <a href="#" className="hover:text-cyan-300 transition-all">
+
+              Services
+
+            </a>
+
+            <a href="#" className="hover:text-cyan-300 transition-all">
+
+              Portfolio
+
+            </a>
+
+            <a href="#" className="hover:text-cyan-300 transition-all">
+
+              Contact
+
+            </a>
+
+          </div>
+
+        </div>
+
+        {/* BOTTOM */}
+        <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-6">
+
+          <p className="text-slate-500 text-sm">
+
+            © 2026 Jove Software. Future Systems Engineering.
+
+          </p>
+
+          <p className="text-slate-500 text-sm">
+
+            Global Enterprise Infrastructure • AI Systems • Cloud Platforms
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </footer>
+  );
+}
